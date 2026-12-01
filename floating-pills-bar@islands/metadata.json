@@ -1,0 +1,7 @@
+{
+  "uuid": "floating-pills-bar@islands",
+  "name": "hassanoof islands",
+  "description": "Floating 3-pill top bar (workspaces + app tab | weather + clock | quick settings). Auto-hides when a window is maximized; hover the top edge to reveal it and push the window down by the bar height.",
+  "shell-version": ["50"],
+  "version": 1
+}

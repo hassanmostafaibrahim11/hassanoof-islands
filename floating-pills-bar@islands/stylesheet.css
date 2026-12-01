@@ -1,0 +1,33 @@
+/* Floating Pills Top Bar */
+
+/* Transparent, compact panel; the pills are drawn separately.
+   Everything inside is scaled by about 0.88 relative to the default bar. */
+#panel.fp-panel {
+  background-color: transparent;
+  box-shadow: none;
+  border: none;
+  height: 30px;
+  font-size: 0.88em;
+}
+
+#panel.fp-panel .panel-corner {
+  -panel-corner-radius: 0;
+  -panel-corner-background-color: transparent;
+  -panel-corner-border-color: transparent;
+  -panel-corner-border-width: 0;
+}
+
+/* Keep the content inside the pills' 3px side margin */
+#panel.fp-panel #panelLeft { padding-left: 3px; }
+#panel.fp-panel #panelRight { padding-right: 3px; }
+
+/* Smaller buttons and icons */
+#panel.fp-panel .panel-button {
+  -natural-hpadding: 10px;
+  -minimum-hpadding: 5px;
+}
+
+#panel.fp-panel .system-status-icon,
+#panel.fp-panel .panel-button StIcon {
+  icon-size: 14px;
+}
